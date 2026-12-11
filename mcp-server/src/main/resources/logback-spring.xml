@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <!--
+        STDIO MCP Server Logging Rule:
+        STDOUT is reserved exclusively for MCP JSON-RPC 2.0 messages.
+        We MUST route all console logs to System.err (STDERR) so they never
+        corrupt the JSON-RPC stream read by the MCP Client.
+    -->
+    <appender name="STDERR" class="ch.qos.logback.core.ConsoleAppender">
+        <target>System.err</target>
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <root level="INFO">
+        <appender-ref ref="STDERR"/>
+    </root>
+</configuration>

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mcp-playground-server": {
+      "command": "java",
+      "args": [
+        "-jar",
+        "../mcp-server/target/mcp-server-1.0.0-SNAPSHOT.jar"
+      ],
+      "env": {
+        "MCP_DOCUMENTS_DIR": "../sample-documents"
+      }
+    }
+  }
+}

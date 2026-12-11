@@ -1,0 +1,19 @@
+AtlasTech Morocco - New Engineer Onboarding Guide
+===================================================
+
+Welcome to AtlasTech Engineering!
+
+Checklist for your first week:
+1. Verify Java 21+ and Maven are configured in your development environment.
+2. Clone the MCP Learning Playground repository.
+3. Obtain a Google Gemini API key from Google AI Studio and set GOOGLE_API_KEY.
+4. Build the multi-module Maven project:
+   .\mvnw.cmd clean package
+5. Run the interactive Spring Boot CLI client and test:
+   - Calculator tools (add, subtract, multiply, divide)
+   - Employee management tools (search, department averages)
+   - Date and time tools (current date, days between dates)
+   - Document search tools (list, search, read local files)
+
+Security Reminder:
+Never commit API keys or secrets to Git. Always use environment variables.
